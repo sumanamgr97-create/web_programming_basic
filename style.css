@@ -1,0 +1,22 @@
+body{ background-color: yellow;}
+
+h1{
+    color:white;
+    background-color:grey;
+}
+p{
+    color:teal;
+}
+h2{
+    color:white;
+    background-color:grey;} 
+    h3{
+    color:white;
+    background-color:grey;}
+    .lead{
+        color:beige
+    }
+    .lead{ color: #0f766e;}
+    .me{color: red;}
+    .uni{color: green;}
+    .hobby{ color: blue;}
